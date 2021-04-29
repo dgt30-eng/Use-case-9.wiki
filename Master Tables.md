@@ -12,7 +12,11 @@ These endpoints return information about the types of data that can make up the 
   [
       {
           "id": 1,
-          "name": "Vehiculo grandes dimensiones"
+          "name": "Vehicle"
+      },
+      {
+          "id": 2,
+          "name": "Mobile"
       }
   ]
   ```
