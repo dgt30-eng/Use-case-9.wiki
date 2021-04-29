@@ -1,4 +1,4 @@
-**Use Case 5** is designed to receive the information of the ubication of towing trucks in real time.
+**Use Case 9** is designed to receive the information of the ubication of towing trucks in real time.
 
 All requests made to the API must be sent to the following URL:
 
