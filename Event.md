@@ -25,9 +25,9 @@ The event is the main part of this data ingestion API. This element is where the
   
   - companyId * (text): Certificate CN
   
-  - actionId * (text): Unique identifier of the event
+  - actionId * (text): Unique event identifier
   
-  - beaconId * (text): unique identifier of the beacon (for example, the MAC)
+  - beaconId * (text): unique beacon identifier (for example, the MAC)
   
   - beaconTypeId * (integer number): beacon type identifier. Possible values in / beaconTypes
   
