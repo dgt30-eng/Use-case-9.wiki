@@ -16,7 +16,7 @@ The event is the main part of this data ingestion API. This element is where the
       "lon": -3.45368,
       "lat": 40.36586,
       "eventTypeId": 1,
-      "informationQualityId": 1,
+      "hdop": 1,
       "speed": 120
   }
   ```
@@ -39,7 +39,7 @@ The event is the main part of this data ingestion API. This element is where the
   
   - eventTypeId * (integer number): identifier of the event type. Possible values in / eventTypes
   
-  - informationQualityId * (integer number): identifier of the type of information quality. Possible values in / informationQualities
+  - hdop * (integer number): DOP value to determine the quality of the GPS information. More information [here](https://en.wikipedia.org/wiki/Dilution_of_precision_(navigation))
   
   - speed (integer number): speed measured in kilometers per hour at which the element is at the moment it sends the event
   
