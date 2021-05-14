@@ -19,3 +19,9 @@ To **publish** information, a REST API is available:
 - The structure of the event can be seen here:
 
 > [Event](publicacion/Event)
+
+## Consumption
+
+The data received as "Intervention" event type by this use case will be published as static events through the outbox.
+
+Information regarding this platform can be found [here](https://gitlab.cmobility30.es/dgt3.0_eng/caso-de-uso-4)
