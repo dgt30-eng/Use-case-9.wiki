@@ -1,5 +1,7 @@
 **Use Case 9** is dedicated to information related to the ubication of towing trucks in real time.
 
+It is an interface to receive the information sent by the different towing truck operators with the dynamic geopositioning information of the vehicle and the states during the rescue operation. This information will be processed and informative events will be generated that will be published by the outbox, so that third parties that connect and can provide the information to their users.
+
 All requests made to the API must be sent to the following URL (URL base):
 
 > https://use-case-9-dev.cmobility30.es:8443
