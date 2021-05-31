@@ -27,3 +27,7 @@ To **publish** information, a REST API is available:
 The data received as "Intervention" event type by this use case will be published as static events through the outbox.
 
 Information regarding this platform can be found [here](https://gitlab.cmobility30.es/dgt3.0_eng/caso-de-uso-4)
+
+#### Information available:
+
+The information that is being published in the development environment is a simulation with non-real information that changes throughout the day, so that the consumer interface can be tested.
