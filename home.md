@@ -8,7 +8,7 @@ All requests made to the API must be sent to the following URL (URL base):
 
 ## Publication
 
-To **publish** information, a REST API is available:
+This use case has a REST API for the publication (sending) of the data by the companies that request it. Details of this can be found in the following sections:
 
 - General details for making a request:
 
@@ -28,6 +28,4 @@ The data received as "Intervention" event type by this use case will be publishe
 
 Information regarding this platform can be found [here](https://gitlab.cmobility30.es/dgt3.0_eng/caso-de-uso-4)
 
-#### Information available:
-
-The information that is being published in the development environment is a simulation with non-real information that changes throughout the day, so that the consumer interface can be tested.
+**Note:** *The information that is being published in the development environment is a simulation with non-real information that changes throughout the day, so that the consumer interface can be tested.*
