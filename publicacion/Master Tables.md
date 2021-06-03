@@ -33,11 +33,15 @@ These endpoints return information about the types of data that can make up the 
   [
       {
           "id": 1,
-          "name": "Start"
+          "name": "VAC en camino"
       },
       {
           "id": 2,
-          "name": "End"
-      } 
+          "name": "VAC en intervención"
+      },
+      {
+          "id": 3,
+          "name": "VAC intervención finalizada"
+      }
   ]
   ```
