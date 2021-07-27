@@ -34,8 +34,66 @@ This use case has a REST API for the publication (sending) of the data by the co
 
 ## Consumption
 
-The data received as "Intervention" event type by this use case will be published as static events through the outbox.
+The data received as **"Intervention"** event type by this use case will be published as static events through the outbox.
 
 Information regarding this platform can be found [here](https://gitlab.cmobility30.es/dgt3.0_eng/caso-de-uso-4)
+
+The response of the consumption request will be a list of elements like the following:
+
+```json
+{
+            "pmvGeomWkt": null,
+            "pmvId": 511,
+            "pmvMsg": "VAC en intervención",
+            "pmvImg": "P50",
+            "pmvType": 1,
+            "pmvProv": null,
+            "pmvRoad": null,
+            "pmvPk": 0.0,
+            "pmvPkIni": 0.0,
+            "pmvPkFin": 0.0,
+            "pmvDirection": 1,
+            "pmvCategory": null,
+            "pmvMode": null,
+            "pmvProvFin": 0,
+            "pmvRoadFin": null,
+            "pmvEvent": 0,
+            "gid": null
+}
+```
+
+- **pmvGeomWkt**: *Does not apply*
+
+- **pmvId**: PMV Identification number
+
+- **pmvMsg**: VAC status message
+
+- **pmvImg**: *Does not apply*
+
+- **pmvType**: PMV type
+
+- **pmvProv**: Event province
+
+- **pmvRoad**: Event road
+
+- **pmvPk**: Event road kilometer
+
+- **pmvPkIni**: *Does not apply*
+
+- **pmvPkFin**: *Does not apply*
+
+- **pmvDirection**: Event road direction
+
+- **pmvCategory**: PMV Category
+
+- **pmvMode**: PMV Mode
+
+- **pmvProvFin**: *Does not apply*
+
+- **pmwRoadFin**: *Does not apply*
+
+- **pmvEvent**: *Does not apply*
+
+- **gid**: *Does not apply*
 
 **Note:** *The information that is being published in the development environment is a simulation with non-real information that changes throughout the day, so that the consumer interface can be tested.*
