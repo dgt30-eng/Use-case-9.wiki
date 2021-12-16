@@ -95,8 +95,6 @@ The response of the consumption request will be a list of elements like the foll
 
 - **gid**: *Does not apply*
 
-**Note:** *The information that is being published in the development environment is a simulation with non-real information that changes throughout the day, so that the consumer interface can be tested.*
-
 ## Errors
 
 As stated above, all HTTP responses other than **200 – OK**, can be considered **invalid**. The format of the error response is like the following example:
