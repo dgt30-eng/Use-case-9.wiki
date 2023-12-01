@@ -53,4 +53,4 @@ The event is the main part of this data ingestion API. This element is where the
   
   - The position provided by the GPS must not have an error greater than 5 meters
   
-  - A maximum age of 30 seconds from UTC time is required
+  - Events will be accepted with a maximum age of 15 seconds with respect to UTC time, and that is not a future data. In case of non-compliance, an HTTP Status: **400 Bad Request Error** code: 10 will be received
