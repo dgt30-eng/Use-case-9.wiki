@@ -28,7 +28,7 @@ The event is the main part of this data ingestion API. This element is where the
   
   - beaconTypeId * (integer number): beacon type identifier. Possible values in / beaconTypes. 1 = Vehicle, 2 = Mobile
   
-  - timestamp * (UTC time): date and time in UTC format of when the event was generated. It must be a maximum of 30 seconds old with respect to UTC time. The date must end with the character 'Z' that marks that it is in UTC
+  - timestamp * (UTC time): date and time in UTC format of when the event was generated. It must be a maximum of 15 seconds old with respect to UTC time. The date must end with the character 'Z' that marks that it is in UTC
   
   - lon * (decimal number): longitude in WGS 84 coordinate system where the event was generated
   
