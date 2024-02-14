@@ -35,7 +35,7 @@ This use case has a REST API for the publication (sending) of the data by the co
 
 The data received as **"Intervention"** event type by this use case will be published as static events through the outbox.
 
-Information regarding this platform can be found [here](https://gitlab.cs.cmobility30.es/dgt3.0_eng/caso-de-uso-4)
+~~Information regarding this platform can be found [here](https://gitlab.cs.cmobility30.es/dgt3.0_eng/caso-de-uso-4)~~
 
 The response of the consumption request will be a list of elements like the following:
 
