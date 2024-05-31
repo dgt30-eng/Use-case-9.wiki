@@ -2,6 +2,6 @@
 
 **Publication**
 
-- [Master Tables](publicacion/Master-Tables)
+- [Master Tables](https://github.com/dgt30-eng/Use-case-9/wiki/Master-Tables)
 
-- [Event](publicacion/Event)
+- [Event](https://github.com/dgt30-eng/Use-case-9/wiki/Event)
