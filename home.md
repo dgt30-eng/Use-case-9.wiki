@@ -2,18 +2,17 @@
 
 It is an interface to receive the information sent by the different towing truck operators with the dynamic geopositioning information of the vehicle and the states during the rescue operation. This information will be processed and informative events will be generated that will be published by the outbox, so that third parties that connect and can provide the information to their users.
 
-The platform has two different functionalities for the **publication (sending)** and for the **subscription (reception)** of information. The first is through a REST API and the second through a real-time MQTT service.
+The platform has the functionality for the publication (sending) of information through a REST API.
 
-Both the publication and subscription functionality require different access certificates that must be requested and supplied by DGT 3.0. If these certificates have not already been requested, they should be requested from *[soporte@cmobility30.es](mailto:soporte@cmobility30.es)*.
+The publication functionality requires access certificates that must be requested and supplied by DGT 3.0. If these certificates have not already been requested, they should be requested from *[soporte@cmobility30.es](mailto:soporte@cmobility30.es)*.
 
-Below are the URLs with which each functionality is accessed:
+Below is the URL with which the functionality is accessed:
 
 | Mode         | URL                                   | Description                                            |
 | ------------ | ------------------------------------- | ------------------------------------------------------ |
 | Publication  | https://pre.cmobility30.es/use-case-9 | Client integration environment endpoint for publishing |
-| Subscription | mqtt://mqtt.pre.cmobility30.es:8883   | Integration environment endpoint for subscription      |
 
-The two functionalities are described below.
+The functionality is described below.
 
 ## Publication
 
