@@ -47,9 +47,8 @@ The event is the main part of this data ingestion API. This element is where the
  * The geographical position must be contained in the Spanish territory
   
  * The order, quantity and frequency of the messages are set out below:
-   1. One single message for event type **Vac en camino** (optional)
    1. As many messages as the duration of the intervention with event type **VAC en intervención** , with a frequency of 100 seconds between two messages.
-   1. One single message of event type **VAC en intervencion** finalizada.
+   2. One single message of event type **VAC en intervencion** finalizada.
   
   - The position provided by the GPS must not have an error greater than 5 meters
   
